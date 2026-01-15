@@ -56,7 +56,7 @@ Open two terminal windows:
 **Terminal 1 - Start Backend Server:**
 ```bash
 cd server
-npm start
+npm run dev 
 ```
 
 **Terminal 2 - Start Frontend:**
